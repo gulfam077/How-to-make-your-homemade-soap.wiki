@@ -1,0 +1,2 @@
+Welcome to the How-to-make-your-homemade-soap-Here are 3 easy recipes!
+Soap ingredients [Silicone Moulds UK](https://eternitysoaplab.com/collections/silicone-moulds) & Plastic Moulds, Soap Bases, Fragrance Oils, Soap Colourants, and much more accessories from Eternity Soap Lab in the UK.
